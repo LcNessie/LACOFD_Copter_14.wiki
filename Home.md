@@ -4,7 +4,7 @@ This arduino sketch tries to mimick the lighting of "Copter 14", a Bell 412 heli
 
 Designed primarily for the Arduino Nano platform, should and could work on others, perhaps with minor modification.
 
-###The circuit
+### The circuit
 * RC inputs on pin D2 and D3 (Interrupt pins)
     * D2 controls nav and strobe lights (assumes 3-way switch)
     * D3 controls flash lights (assumes 2-way switch)
