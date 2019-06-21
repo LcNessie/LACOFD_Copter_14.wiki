@@ -1,5 +1,3 @@
-# Known shortcomings
-
 ### Millisecond clock rollover
    Every 50-ish days, the millisecond clock will roll over.
    To prevent a program malfunction, all clocks are reset to 0 when this is detected.
